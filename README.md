@@ -12,8 +12,18 @@ Cenários de teste da [API Restful Booker: auth e booking](https://restful-booke
 
 # O pipeline
 
-1. A esteira de execução é iniciada após um `push` ou `pull request` da branch `part-2`
-2. Ou através do `workflow_dispatch`
+O workflow [cypress.yml](.github/workflows/cypress.yml) roda no GitHub Actions.
+
+## Quando é executado
+
+1. Após um `push` ou `pull request` na branch `part2`
+2. Manualmente, pelo `workflow_dispatch`: aba **Actions** → **Minha primeira execução com actions** → botão **Run workflow**
+
+## Etapas
+
+1. **Checkout**: baixa o código do repositório no runner (`ubuntu-latest`)
+2. **Set up Node.js**: configura o Node 18
+3. **Cypress run**: a action oficial `cypress-io/github-action` instala as dependências e executa os testes no Chrome com `--record`, enviando o resultado para o [Cypress Cloud](https://cloud.cypress.io/projects/mn1tot/runs)
 
 # Segredos
 
@@ -24,6 +34,9 @@ Devem ser configurados em `Settings → Secrets and variables → Actions`:
 
 # Execução local
 
-1. `git clone https://github.com/nson22/trilha-cypress-api-automation`
-2. `npm i`
-3. `npm run run-api-tests-local`
+1. `git clone https://github.com/nson22/trilha-cypress-api-automation -b part2`
+2. `cd trilha-cypress-api-automation`
+3. `npm i`
+4. `npm run run-api-tests-local`
+
+A execução local não grava no Cypress Cloud, por isso não precisa dos segredos.
