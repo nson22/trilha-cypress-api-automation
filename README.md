@@ -40,3 +40,14 @@ Devem ser configurados em `Settings → Secrets and variables → Actions`:
 4. `npm run run-api-tests-local`
 
 A execução local não grava no Cypress Cloud, por isso não precisa dos segredos.
+
+## Algumas questões…
+
+Fica como a reflexão as seguintes questões, que vão te ajudar a entender o que deseja para sua carreira e o que deseja explorar mais sobre o Cypress ou até mesmo sobre outras ferramentas. Sintam-se à vontade para fazerem postagens colocando seu ponto de vista ou até mesmo compartilhando novas informações a respeito de pipeline de testes.
+
+1 - Até que ponto devemos aprender sobre configuração de pipelines como QAs?
+No momento atual com agents que ajudam, e muito, a parte manual e trabalhosa de configuração dos pipelines os QAs devem não só entender como os pipelines funcionam mas também entender como os agents podem contribuir no gerenciamento desses processos agilizando entregas e diminuindo os custos.
+
+2 - Qual ferramenta/recurso do Cypress Cloud achou mais interessante? - Controle centralizado dos testes - Dashboard de analise
+
+3 - Quais outras ferramentas no mercado existem que também possuem esse tipo de integração com pipelines de testes? Pesquise algumas e resuma. - TravisCI: Plataforma com foco na DX porém também oferece formas de integrações com plataformas de testes como o Cypress Cloud - Codemagic: Plataforma focada em CI/CD para aplicativos mobiles e Flutter também pode ser usada para integrar testes - Jenkins: Plataforma amplamente utilizada por empresas que gostam de controlar todos os aspectos do CI/CD - Firebase: Plataforma integrada com o desenvolvimento de aplicativos mobile com suporte a testes integrados dentro da própria ferramenta com o gerenciamento de testes e execuções
