@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "run-api-tests": "npx cypress run --record -C cypress.config.js --spec cypress/e2e/APITests ",
-    "run-other-tests": "npx cypress run --record -C cypress.config.js "
+    "run-other-tests": "npx cypress run --record -C cypress.config.js ",
+    "run-api-tests-local": "npx cypress run -C cypress.config.js --spec cypress/e2e/APITests "
   },
   "author": "",
   "license": "ISC",
