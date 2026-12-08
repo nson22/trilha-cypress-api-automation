@@ -1,20 +1,20 @@
 const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
-  projectId: 'jv3vn6',
+  projectId: process.env.CYPRESS_PROJECT_ID,
   e2e: {
-    baseUrl:'https://restful-booker.herokuapp.com',
+    baseUrl: "https://restful-booker.herokuapp.com",
     requestTimeout: 6000,
     responseTimeout: 6000,
     setupNodeEvents(on, config) {
       // implement node event listeners here
     },
-    env:{
+    env: {
       requestMode: true,
       hideCredentials: true,
-      username : 'admin',
-      password : 'password123',
-      auth_url: '/auth'
-    }
+      username: "admin",
+      password: "password123",
+      auth_url: "/auth",
+    },
   },
 });

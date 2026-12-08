@@ -1,36 +1,30 @@
-name:  Minha primeira execução com actions
+name: Minha primeira execução com actions
 # Controls when the workflow will run
 on:
   # Triggers the workflow on push or pull request events but only for the "main" branch
   push:
-    branches: [ "part2" ]
+    branches: ["part2"]
   pull_request:
-    branches: [ "part2" ]
+    branches: ["part2"]
 jobs:
   cypress-run:
     # The type of runner that the job will run on
     runs-on: ubuntu-latest
-    container:
-      image: cypress/browsers:node18.12.0-chrome106-ff106
-      options: --user 1001
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       # Install NPM dependencies, cache them correctly
       # and run all Cypress tests
-      
+
       - name: Set up Node.js
         uses: actions/setup-node@v3.8.1
         with:
           node-version: 18
 
-      - name: Install dependencies
-        run: npm ci
-
       - name: Cypress run
         uses: cypress-io/github-action@v6
         with:
-          command: npm run run-other-tests 
+          command: npm run run-other-tests
           browser: chrome
           record: true
 
